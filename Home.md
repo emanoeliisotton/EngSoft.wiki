@@ -1,12 +1,41 @@
-# Projeto de Gestão de Solicitação e Recebimento de Materiais em Estabelecimentos de Saúde
+## UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
+## ESCOLA POLITÉCNICA
 
-## Visão Geral
+***
 
-Este projeto é um sistema de gestão de solicitação e recebimento de materiais desenvolvido para estabelecimentos de saúde. O sistema foi projetado para otimizar e simplificar o processo de compra e recebimento de materiais médicos e de saúde, melhorando a eficiência das operações e garantindo o fornecimento oportuno de suprimentos vitais.
+## Sistema de gestão de estoque para centros de saúde - GECES
 
-## Objetivos
+***
 
-O principal objetivo deste sistema é permitir uma interação suave entre o almoxarife do estabelecimento de saúde e os fornecedores de materiais, automatizando o fluxo de trabalho e reduzindo erros. Os objetivos específicos incluem:
+# Equipe (engenheiro e desenvolvedores):  
+
+***
+
+**Emanoeli Trindade Isotton**
+
+***
+
+# Chapecó, 15 de outubro de 2023
+
+
+
+## 1. Introdução 
+
+***
+
+# 1.1 Resumo do Projeto (Descrição textual)
+
+***
+
+**1.1.1 Descrição textual**
+
+Ao acessar o sistema sua primeira tela é a tela de login solicitando usuário e senha válidos que já vem cadastros no banco de dados. Ao acessar o sistema com o usuário desejado, será possível visualizar as telas na qual o mesmo possui permissões pré definidas no sistema pelo usuário administrador. O usuário irá acessar a aba ‘Estoque’ e após, acessar a aba ‘Compras’. O mesmo inicia a criação de uma nova compra, preenchendo os campos requisitados e os itens aos quais deseja realizar a compra, após o usuário deve finalizar a compra e a nota de compra é enviada ao fornecedor ao qual faz então o registro da compra e o envio dos itens à unidade de saúde que fez a solicitação. Ao receber na unidade de saúde os itens, o almoxarife faz a conferência dos itens recebidos e então finaliza a compra, informando que todos os itens estão corretos.
+
+**1.1.2 Caracteristicas gerais do Sistema de gestão de estoque para centros de saúde - GECES**
+
+***
+
+O principal objetivo deste sistema é permitir uma interação facilitada entre o almoxarife do estabelecimento de saúde e os fornecedores de materiais, automatizando o fluxo de trabalho e reduzindo erros. Os objetivos específicos incluem:
 
 1. Facilitar a solicitação de compra de materiais por parte do almoxarife do estabelecimento de saúde.
 2. Permitir que os fornecedores recebam e processem as solicitações de compra de materiais.
@@ -15,8 +44,6 @@ O principal objetivo deste sistema é permitir uma interação suave entre o alm
 5. Simplificar a conferência de materiais no estabelecimento de saúde ao recebê-los.
 6. Garantir a precisão e integridade dos registros relacionados aos materiais recebidos.
 7. Fornecer relatórios e análises para ajudar na tomada de decisões relacionadas à gestão de materiais.
-
-## Funcionalidades
 
 O sistema de gestão de solicitação e recebimento de materiais em estabelecimentos de saúde oferece uma variedade de funcionalidades para atender às necessidades dos usuários. Alguns dos recursos-chave incluem:
 
@@ -34,9 +61,53 @@ O sistema de gestão de solicitação e recebimento de materiais em estabelecime
 - **Notificações em Tempo Real:** Recebe notificações sobre atualizações no status das solicitações.
 - **Relatórios de Desempenho:** Fornece dados sobre o desempenho das entregas e pedidos atendidos.
 
-## Tecnologia e Requisitos
+## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
+***
 
-O sistema de gestão é baseado em uma plataforma online, garantindo acesso fácil e seguro. É essencial que o sistema seja acessível por meio de dispositivos com conexão à Internet, como computadores, tablets e smartphones. Os requisitos de segurança e privacidade de dados são prioridade máxima para garantir a integridade das informações do estabelecimento de saúde e dos fornecedores.
+Nesta seção, discutiremos a plataforma de desenvolvimento necessária para trabalhar no sistema. Isso inclui os equipamentos dos desenvolvedores e as ferramentas de software necessárias para contribuir para o projeto.
+
+**1.2.1 Equipamentos dos Desenvolvedores**
+
+Para colaborar efetivamente no desenvolvimento do sistema, os desenvolvedores devem ter acesso a hardware adequado. Recomenda-se o seguinte conjunto de equipamentos:
+
+1. **Computador Pessoal**: Um computador pessoal (PC) ou laptop é essencial para o desenvolvimento. Ele deve ser capaz de executar as ferramentas de desenvolvimento e proporcionar um ambiente de trabalho confortável.
+
+2. **Conexão à Internet**: É necessário ter uma conexão à Internet estável para clonar o repositório, baixar dependências e colaborar com a equipe de desenvolvimento.
+
+3. **Navegador da Web**: Um navegador da web moderno, como Google Chrome, Mozilla Firefox ou Safari, é necessário para testar o sistema e verificar sua compatibilidade.
+
+4. **Sistema Operacional**: O sistema é baseado em PHP e MySQL e é compatível com uma variedade de sistemas operacionais, incluindo Windows, macOS e Linux. Certifique-se de ter um sistema operacional compatível.
+
+**1.2.2 Ferramentas de Software**
+
+O desenvolvimento do sistema requer a instalação de várias ferramentas de software e tecnologias. Aqui estão as principais ferramentas necessárias:
+
+1. **Servidor Web**: Você precisará de um servidor web para executar o sistema localmente. 
+
+2. **PHP**: O sistema é escrito em PHP, portanto, é necessário ter o PHP instalado no seu servidor. Recomenda-se usar a versão 7.x ou superior.
+
+3. **MySQL**: O banco de dados é alimentado pelo MySQL. Certifique-se de ter o MySQL instalado e configurado com as credenciais apropriadas no arquivo de configuração do sistema.
+
+4. **Git**: O controle de versão é gerenciado usando o Git. Certifique-se de ter o Git instalado para clonar o repositório, fazer contribuições e acompanhar as atualizações.
+
+5. **Ambiente de Desenvolvimento Integrado (IDE)**: Embora você possa usar um editor de texto simples, recomenda-se o uso de um IDE para PHP, como o Visual Studio Code, PHPStorm ou NetBeans, para facilitar o desenvolvimento.
+
+6. **Gerenciador de Dependências**: O sistema pode depender de bibliotecas e componentes externos. Use um gerenciador de dependências, como o Composer, para instalar e gerenciar essas dependências automaticamente.
+
+7. **Navegador da Web para Testes**: Tenha um navegador da web moderno instalado para testar o sistema e verificar a experiência do usuário.
+
+**1.2.3 Configuração do Ambiente de Desenvolvimento**
+
+Após instalar as ferramentas e configurar o ambiente de desenvolvimento, você pode clonar o repositório do projeto e começar a colaborar. Certifique-se de seguir as instruções de instalação no README do projeto para configurar o sistema localmente e iniciar o desenvolvimento.
+
+Lembre-se de manter seu ambiente de desenvolvimento atualizado, acompanhar as dependências do projeto e colaborar de acordo com as diretrizes da equipe de desenvolvimento. Isso garantirá uma experiência de desenvolvimento suave e produtiva.
+
+**1.2.4 Suporte e Dúvidas**
+
+Se você encontrar problemas com a configuração do ambiente de desenvolvimento ou tiver dúvidas específicas sobre as ferramentas de desenvolvimento, não hesite em entrar em contato com a equipe de desenvolvimento ou utilizar os canais de suporte disponíveis para obter ajuda.
+
+## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+
 
 ## Benefícios
 
