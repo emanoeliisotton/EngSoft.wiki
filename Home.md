@@ -228,7 +228,7 @@ O sistema é projetado levando em consideração a diversidade de conhecimento, 
 
 **DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)** SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE: Ao acessar o sistema sua primeira tela é a tela de login solicitando usuário e senha válidos que já vem cadastros no banco de dados. Ao acessar o sistema com o usuário desejado, será possível visualizar as telas na qual o mesmo possui permissões pré definidas no sistema pelo usuário administrador. O usuário irá acessar a aba ‘Estoque’ e após, acessar a aba ‘Compras’. O mesmo inicia a criação de uma nova compra, preenchendo os campos requisitados e os itens aos quais deseja realizar a compra, após o usuário deve finalizar a compra e a nota de compra é enviada ao fornecedor ao qual faz então o registro da compra e o envio dos itens à unidade de saúde que fez a solicitação. Ao receber na unidade de saúde os itens, o almoxarife faz a conferência dos itens recebidos e então finaliza a compra, informando que todos os itens estão corretos.
 
-![](https://github.com/emanoeliisotton/EngSoft/blob/main/NovoDiagrama.png)
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/Diagrama%20UML.png)
 
 
 
