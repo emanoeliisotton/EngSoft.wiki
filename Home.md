@@ -115,7 +115,32 @@ A plataforma de operação refere-se ao ambiente em que o sistema ou aplicativo 
 **Operação para Servidores Web:**
 Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web: Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: PHP, JavaScript. Frameworks e Bibliotecas: Zend (Python), Node.js (JavaScript). A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.
 
-### 1.4 Funções do Produto
+### 1.4 Perspectiva do produto
+
+***
+#### 1.4.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+
+***
+
+O Sistema de gestão de estoque para centros de saúde opera principalmente como uma aplicação baseada em navegador web. Esta abordagem oferece flexibilidade e acessibilidade a partir de diferentes dispositivos com acesso à internet. Abaixo, detalhamos o modo de operação baseado em navegador web.
+
+**Acesso via Navegador Web**
+
+Os clientes/usuários podem acessar o sistema por meio de um navegador da web padrão em qualquer dispositivo compatível com uma conexão à Internet. As principais características deste modo de operação incluem:
+
+1. **Multiplataforma**: O sistema é compatível com diversos sistemas operacionais, incluindo Windows, macOS, Linux, iOS e Android.
+
+2. **Navegadores Compatíveis**: O sistema é projetado para funcionar com uma variedade de navegadores da web modernos, como Google Chrome, Mozilla Firefox, Safari e Microsoft Edge.
+
+3. **Interface de Usuário Amigável**: A interface de usuário é otimizada para proporcionar uma experiência intuitiva e eficaz, independentemente do tamanho da tela do dispositivo utilizado.
+
+4. **Acesso Seguro**: Os usuários acessam o sistema por meio de autenticação segura, garantindo a proteção de dados e informações sensíveis.
+
+5. **Atualizações Contínuas**: O sistema pode ser atualizado de forma transparente e regular para fornecer novas funcionalidades e melhorias de segurança.
+
+O modo de operação baseado em navegador web é uma abordagem eficaz para garantir que os clientes/usuários tenham acesso ao sistema de forma conveniente, segura e flexível. Ele atende às demandas de acessibilidade, escalabilidade e compatibilidade cruzada.
+
+### 1.5 Funções do Produto
 
 ***
 
@@ -161,8 +186,43 @@ Nesta seção, descreveremos as funções do produto, ou seja, as principais cap
 
 **Descrição**: O sistema deve permitir a personalização das preferências e configurações dos usuários, como notificações, idioma e layout.
 
-## Conclusão
+### 1.7 Características dos Usuários
+***
 
-Este projeto de gestão de solicitação e recebimento de materiais em estabelecimentos de saúde é uma ferramenta valiosa para melhorar a eficiência e a eficácia na gestão de materiais médicos e de saúde. Ao otimizar o processo de compra e recebimento, ele contribui para a qualidade e segurança dos serviços de saúde prestados.
+O Sistema de Gestão de Solicitação e Recebimento de Materiais em Estabelecimentos de Saúde é projetado para atender a uma variedade de usuários com diferentes níveis de formação e especializações. A seguir, descreveremos as principais características dos usuários que interagem com o sistema:
 
-Lembre-se de que esta é apenas uma introdução inicial para a WIKI do projeto. É importante expandir cada seção com informações mais detalhadas, instruções de uso e documentação técnica. Além disso, certifique-se de manter a WIKI atualizada à medida que o projeto evolui e se expande.
+1. **Almoxarifes**:
+   - **Formação**: A formação dos almoxarifes pode variar, indo desde profissionais com ensino médio até aqueles com formação técnica ou superior em áreas relacionadas à gestão de materiais e logística.
+   - **Especializações**: Almoxarifes podem possuir especializações em áreas como administração de materiais, gestão de estoque ou logística hospitalar.
+   - **Experiência**: Muitos almoxarifes têm experiência prévia na gestão de materiais em estabelecimentos de saúde.
+   - **Funções**: Os almoxarifes são responsáveis pela criação, gerenciamento e rastreamento de solicitações de compra de materiais no sistema. Eles também realizam a conferência dos materiais recebidos.
+
+2. **Fornecedores**:
+   - **Formação**: Os fornecedores podem incluir equipes de logística e atendimento ao cliente com formação variada, desde ensino médio até especializações em áreas relacionadas ao fornecimento de materiais de saúde.
+   - **Especializações**: Muitos fornecedores têm experiência em gerenciamento de estoque e logística de materiais médicos.
+   - **Experiência**: Fornecedores geralmente possuem experiência na entrega de materiais de saúde para estabelecimentos de saúde.
+   - **Funções**: Os fornecedores recebem, processam, separam e enviam os materiais solicitados pelos almoxarifes. Eles atualizam o status das solicitações no sistema.
+
+3. **Administradores do Sistema**:
+   - **Formação**: Administradores do sistema geralmente possuem formação técnica ou superior em tecnologia da informação ou administração.
+   - **Especializações**: Eles podem ter experiência em administração de sistemas, segurança da informação e gerenciamento de bases de dados.
+   - **Experiência**: Administradores do sistema têm conhecimento técnico avançado em manutenção e gerenciamento de sistemas de software.
+   - **Funções**: Administradores do sistema são responsáveis pela manutenção, segurança e atualizações do sistema, além de gerenciar contas de usuários e fornecer suporte técnico.
+
+4. **Usuários Finais**:
+   - **Formação**: Usuários finais incluem profissionais de saúde, como médicos, enfermeiros, técnicos de laboratório e outros funcionários que não têm uma especialização em gestão de materiais.
+   - **Especializações**: Os usuários finais se especializam em áreas médicas e de saúde específicas.
+   - **Experiência**: Eles têm experiência em suas respectivas áreas de atuação no estabelecimento de saúde.
+   - **Funções**: Os usuários finais podem criar solicitações de compra de materiais de acordo com as necessidades de suas unidades e departamentos.
+
+O sistema é projetado levando em consideração a diversidade de conhecimento, experiência e especializações dos usuários. A interface de usuário é intuitiva e amigável, facilitando o uso por parte de pessoas com diferentes níveis de formação. Além disso, recursos de treinamento e documentação são fornecidos para auxiliar os usuários na utilização eficaz do sistema.
+
+## 2.2 Requisitos funcionais
+
+***
+
+### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+
+**DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)** SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE: Ao acessar o sistema sua primeira tela é a tela de login solicitando usuário e senha válidos que já vem cadastros no banco de dados. Ao acessar o sistema com o usuário desejado, será possível visualizar as telas na qual o mesmo possui permissões pré definidas no sistema pelo usuário administrador. O usuário irá acessar a aba ‘Estoque’ e após, acessar a aba ‘Compras’. O mesmo inicia a criação de uma nova compra, preenchendo os campos requisitados e os itens aos quais deseja realizar a compra, após o usuário deve finalizar a compra e a nota de compra é enviada ao fornecedor ao qual faz então o registro da compra e o envio dos itens à unidade de saúde que fez a solicitação. Ao receber na unidade de saúde os itens, o almoxarife faz a conferência dos itens recebidos e então finaliza a compra, informando que todos os itens estão corretos.
+
+## 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
