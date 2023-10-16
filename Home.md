@@ -1,9 +1,9 @@
-## UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
-## ESCOLA POLITÉCNICA
+# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
+# ESCOLA POLITÉCNICA
 
 ***
 
-## Sistema de gestão de estoque para centros de saúde - GECES
+# Sistema de gestão de estoque para centros de saúde - GECES
 
 ***
 
@@ -15,7 +15,7 @@
 
 ***
 
-# Chapecó, 15 de outubro de 2023
+### Chapecó, 15 de outubro de 2023
 
 
 
@@ -23,7 +23,7 @@
 
 ***
 
-# 1.1 Resumo do Projeto (Descrição textual)
+### 1.1 Resumo do Projeto (Descrição textual)
 
 ***
 
@@ -47,21 +47,21 @@ O principal objetivo deste sistema é permitir uma interação facilitada entre 
 
 O sistema de gestão de solicitação e recebimento de materiais em estabelecimentos de saúde oferece uma variedade de funcionalidades para atender às necessidades dos usuários. Alguns dos recursos-chave incluem:
 
-### Para o Almoxarife:
+####**Para o Almoxarife:**
 
 - **Solicitação de Compra:** Permite ao almoxarife criar solicitações de compra para os materiais necessários, especificando quantidades e outros detalhes relevantes.
 - **Acompanhamento em Tempo Real:** Fornece informações em tempo real sobre o status das solicitações de compra.
 - **Conferência de Materiais:** Facilita a verificação dos materiais recebidos e a atualização do status no sistema.
 - **Relatórios e Histórico:** Permite ao almoxarife acessar relatórios detalhados e um histórico das solicitações de compra.
 
-### Para o Fornecedor:
+####**Para o Fornecedor:**
 
 - **Recebimento de Solicitações:** Os fornecedores recebem as solicitações de compra e podem processá-las por meio do sistema.
 - **Separação e Envio de Materiais:** Permite que os fornecedores selecionem, embalem e enviem os materiais solicitados.
 - **Notificações em Tempo Real:** Recebe notificações sobre atualizações no status das solicitações.
 - **Relatórios de Desempenho:** Fornece dados sobre o desempenho das entregas e pedidos atendidos.
 
-## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
+### 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 ***
 
 Nesta seção, discutiremos a plataforma de desenvolvimento necessária para trabalhar no sistema. Isso inclui os equipamentos dos desenvolvedores e as ferramentas de software necessárias para contribuir para o projeto.
@@ -106,7 +106,7 @@ Lembre-se de manter seu ambiente de desenvolvimento atualizado, acompanhar as de
 
 Se você encontrar problemas com a configuração do ambiente de desenvolvimento ou tiver dúvidas específicas sobre as ferramentas de desenvolvimento, não hesite em entrar em contato com a equipe de desenvolvimento ou utilizar os canais de suporte disponíveis para obter ajuda.
 
-## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 
 
 ## Benefícios
