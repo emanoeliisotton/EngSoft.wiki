@@ -47,14 +47,14 @@ O principal objetivo deste sistema é permitir uma interação facilitada entre 
 
 O sistema de gestão de solicitação e recebimento de materiais em estabelecimentos de saúde oferece uma variedade de funcionalidades para atender às necessidades dos usuários. Alguns dos recursos-chave incluem:
 
-####**Para o Almoxarife:**
+**Para o Almoxarife:**
 
 - **Solicitação de Compra:** Permite ao almoxarife criar solicitações de compra para os materiais necessários, especificando quantidades e outros detalhes relevantes.
 - **Acompanhamento em Tempo Real:** Fornece informações em tempo real sobre o status das solicitações de compra.
 - **Conferência de Materiais:** Facilita a verificação dos materiais recebidos e a atualização do status no sistema.
 - **Relatórios e Histórico:** Permite ao almoxarife acessar relatórios detalhados e um histórico das solicitações de compra.
 
-####**Para o Fornecedor:**
+**Para o Fornecedor:**
 
 - **Recebimento de Solicitações:** Os fornecedores recebem as solicitações de compra e podem processá-las por meio do sistema.
 - **Separação e Envio de Materiais:** Permite que os fornecedores selecionem, embalem e enviem os materiais solicitados.
@@ -108,6 +108,15 @@ Se você encontrar problemas com a configuração do ambiente de desenvolvimento
 
 ### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 
+A plataforma de operação refere-se ao ambiente em que o sistema ou aplicativo é executado no equipamento do cliente ou usuário. Para o sistema de controle estoque definido anteriormente, inicialmente o sistema será disponibilizado apenas em servidores WEB.
+
+** Operação para Servidores Web:**
+Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web:
+Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: Python, JavaScript,
+Ruby. Frameworks e Bibliotecas: Django (Python), Node.js (JavaScript), Ruby on Rails (Ruby).
+A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos,
+garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de
+usuários.
 
 ## Benefícios
 
