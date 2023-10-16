@@ -1,4 +1,4 @@
-# WIKI do Projeto de Gestão de Solicitação e Recebimento de Materiais em Estabelecimentos de Saúde
+# Projeto de Gestão de Solicitação e Recebimento de Materiais em Estabelecimentos de Saúde
 
 ## Visão Geral
 
