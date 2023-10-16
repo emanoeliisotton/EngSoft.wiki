@@ -108,30 +108,58 @@ Se você encontrar problemas com a configuração do ambiente de desenvolvimento
 
 ### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 
+***
+
 A plataforma de operação refere-se ao ambiente em que o sistema ou aplicativo é executado no equipamento do cliente ou usuário. Para o sistema de controle estoque definido anteriormente, inicialmente o sistema será disponibilizado apenas em servidores WEB.
 
-** Operação para Servidores Web:**
-Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web:
-Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: Python, JavaScript,
-Ruby. Frameworks e Bibliotecas: Django (Python), Node.js (JavaScript), Ruby on Rails (Ruby).
-A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos,
-garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de
-usuários.
+**Operação para Servidores Web:**
+Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web: Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: PHP, JavaScript. Frameworks e Bibliotecas: Zend (Python), Node.js (JavaScript). A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.
 
-## Benefícios
+### 1.4 Funções do Produto
 
-Este projeto traz inúmeros benefícios para estabelecimentos de saúde e fornecedores de materiais, incluindo:
+***
 
-- Redução de erros humanos na gestão de materiais.
-- Melhoria da eficiência operacional.
-- Maior transparência nas operações de compra.
-- Melhoria na comunicação entre almoxarifes e fornecedores.
-- Maior controle sobre o estoque de materiais.
-- Redução de custos operacionais.
+Nesta seção, descreveremos as funções do produto, ou seja, as principais capacidades e características que o Sistema de Gestão de Solicitação e Recebimento de Materiais em Estabelecimentos de Saúde deve oferecer. Cada função será detalhada por meio de requisitos específicos, identificados como R1.1, R1.2, etc.
 
-## Implementação
+**R1.1 - Solicitação de Compra de Materiais**
 
-A implementação bem-sucedida do sistema de gestão de solicitação e recebimento de materiais em estabelecimentos de saúde envolve a colaboração entre a equipe de TI, o almoxarife e os fornecedores. É importante treinar todos os envolvidos para garantir que o sistema seja utilizado eficazmente.
+**Descrição**: O sistema deve permitir que o almoxarife do estabelecimento de saúde crie solicitações de compra de materiais necessários, fornecendo detalhes, como nome do material, quantidade, descrição e prioridade.
+
+**R1.2 - Gerenciamento de Solicitações de Compra**
+
+**Descrição**: O sistema deve ser capaz de gerenciar as solicitações de compra de forma eficiente, permitindo que os almoxarifes visualizem, editem, cancelem ou acompanhem o status de suas solicitações em tempo real.
+
+**R1.3 - Recebimento de Solicitações pelos Fornecedores**
+
+**Descrição**: Os fornecedores devem receber as solicitações de compra dos almoxarifes por meio do sistema. Eles devem ser capazes de visualizar todas as solicitações pendentes e aceitar ou recusar os pedidos.
+
+**R1.4 - Separação e Envio de Materiais pelos Fornecedores**
+
+**Descrição**: Os fornecedores devem ser capazes de separar os itens solicitados, empacotá-los adequadamente e enviá-los para o estabelecimento de saúde de acordo com as solicitações de compra aceitas.
+
+**R1.5 - Rastreamento em Tempo Real**
+
+**Descrição**: O sistema deve oferecer rastreamento em tempo real das solicitações de compra, permitindo que os almoxarifes e os fornecedores saibam o status atual das solicitações, desde a criação até o recebimento.
+
+**R1.6 - Conferência de Materiais**
+
+**Descrição**: Após o recebimento dos materiais, o estabelecimento de saúde deve ser capaz de conferir os itens no sistema, indicando quais itens foram recebidos corretamente e quais estão em falta. Isso atualizará o status da solicitação.
+
+**R1.7 - Relatórios e Análises**
+
+**Descrição**: O sistema deve gerar relatórios detalhados sobre as solicitações de compra, o desempenho dos fornecedores, os materiais mais frequentemente solicitados e outras métricas úteis. Esses relatórios ajudarão na tomada de decisões e no gerenciamento de materiais.
+
+**R1.8 - Notificações e Comunicação**
+
+**Descrição**: O sistema deve permitir a comunicação eficaz entre os almoxarifes e os fornecedores por meio de notificações automatizadas e mensagens internas no sistema. Isso garantirá uma colaboração eficiente.
+
+**R1.9 - Segurança e Autenticação**
+
+**Descrição**: O sistema deve garantir a segurança dos dados e informações confidenciais. Os usuários devem ser autenticados de forma segura e ter acesso somente às funções relevantes às suas atribuições.
+
+**R1.11 - Personalização**
+
+**Descrição**: O sistema deve permitir a personalização das preferências e configurações dos usuários, como notificações, idioma e layout.
 
 ## Conclusão
 
