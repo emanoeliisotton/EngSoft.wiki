@@ -7,7 +7,7 @@
 
 ***
 
-# Equipe (engenheiro e desenvolvedores):  
+### Equipe (engenheiro e desenvolvedores):  
 
 ***
 
