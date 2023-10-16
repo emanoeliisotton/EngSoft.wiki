@@ -274,6 +274,57 @@ Rec ..> Conf                  #red;line:red;text:red
 Conf ..> Finalizar            #red;line:red;text:red
 @enduml
 
+&lt;tr&gt;
+&lt;td style=&quot;width: 25%; border: 2px solid black;&quot;&gt;
+@startuml &lt;br&gt;
+!theme cloudscape-design &lt;br&gt;
+top to bottom direction &lt;br&gt;
+!define BACKGROUND_COLOR white &lt;br&gt;
+skinparam backgroundColor BACKGROUND_COLOR &lt;br&gt;
+actor Atendente as Atend &lt;br&gt;
+actor Caixa as Caixa &lt;br&gt;
+actor Cliente as Cli &lt;br&gt;
+actor Cozinheiro as Cozin &lt;br&gt;
+Atend &lt;|-- Caixa #orange;line:orange;line.bold;text:orange &lt;br&gt;
+rectangle &quot;SISTEMA DE COMPRA DE MATERIA PRIMA - SCMP&quot; as
+Sistema #white;line:black;line.bold;text:black; { &lt;br&gt;
+usecase &quot;Atender Cliente&quot; as At &lt;br&gt;
+usecase &quot;Consultar Cardápio&quot; as Card &lt;br&gt;
+usecase &quot;Solicitar Lanche&quot; as Sol &lt;br&gt;
+usecase &quot;Aguardar Entrega&quot; as Ag &lt;br&gt;
+usecase &quot;Enviar Pedido\n à Cozinha&quot; as Env &lt;br&gt;
+usecase &quot;Preparar Lanche&quot; as Prep &lt;br&gt;
+usecase &quot;Entregar Lanche&quot; as Ent &lt;br&gt;
+} &lt;br&gt;
+Cli -right- Sol #blue;line:blue;line.bold;text:blue &lt;br&gt;
+Cli -right- Card #blue;line:blue;line.bold;text:blue &lt;br&gt;
+Cli -right- Pag #blue;line:blue;line.bold;text:blue &lt;br&gt;
+Cli -right- Ent #blue;line:blue;line.bold;text:blue &lt;br&gt;
+Cli -right- Ag #blue;line:blue;line.bold;text:blue &lt;br&gt;
+(At) &lt;|-- (Ent)
+#orange;line:orange;line.bold;text:orange &lt;br&gt;
+Atend -- At #blue;line:blue;line.bold;text:blue &lt;br&gt;
+Caixa -- Pag #blue;line:blue;line.bold;text:blue
+&lt;br&gt;
+Caixa -- Env #blue;line:blue;line.bold;text:blue
+&lt;br&gt;
+Cozin -left- Prep #blue;line:blue;line.bold;text:blue
+&lt;br&gt;
+Cozin -left- Ent #blue;line:blue;line.bold;text:blue
+&lt;br&gt;
+Env ..&gt; Pag #red;line:red;text:red : &lt;&lt;include&gt;&gt;
+
+&lt;br&gt;
+Prep ..&gt; Env #red;line:red;text:red : &lt;&lt;include&gt;&gt;
+&lt;br&gt;
+Ent ..&gt; Prep #red;line:red;text:red : &lt;&lt;include&gt;&gt;
+&lt;br&gt;
+Card ..&gt; Sol #red;line:red;text:red : &lt;&lt;extend&gt;&gt;
+&lt;br&gt;
+@enduml &lt;br&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
 ***
