@@ -274,6 +274,7 @@ Conf ..> Finalizar                        #red;line:red;text:red
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
 ***
+**Caso 1**
 
 Caso de Uso: Solicitar compra
 Atores: Almoxarife
@@ -283,15 +284,60 @@ Tipo: Primário, essencial.
 Referência (as funções básicas): 
 
 Sequências Típicas de Eventos:
-|                 Ação do Ator                       |            Resposta do Sistema            |
-| -------------------------------------------------- | ----------------------------------------- |
-| 1 - Acessar o sistema e a tela de compra           | _                                         |
-| 2 - Criar um nova compra                           | _                                         | 
-| 3 - Inserir itens desejados                        | _                                         |
-| 4 - Enviar compra                                  | O sistema gera um impresso da solicitação |
-| Exceções:                                                                                      |
-| 5 - No passo 2 e 4 o almoxarife desiste do pedido. | _                                         |
-| 6 - No passo 3 o usuário apaga um item inserido.   | _                                         |
-| 7 - No passo 4 o usuário não envia a compra.       | _                                         |
-| 8 - No passo 3 o usuário apaga todos os itens      | _                                         |
-| 9 - No passo 4 o usuário envia a compra em branco  |  Informa a necessidade de iserção do item |
+|                 Ação do Ator                        |               Resposta do Sistema             |
+| --------------------------------------------------  | --------------------------------------------- |
+| 1 - Acessar o sistema e a tela de compra            | _                                             |
+| 2 - Criar um nova compra                            | _                                             | 
+| 3 - Inserir itens desejados                         | _                                             |
+| 4 - Enviar compra                                   | 5 - O sistema gera um impresso da solicitação |
+| Exceções:                                                                                           |
+| 6 - No passo 2 e 4 o almoxarife desiste do pedido.  | _                                             |
+| 7 - No passo 3 o usuário apaga um item inserido.    | _                                             |
+| 8 - No passo 4 o usuário não envia a compra.        | _                                             |
+| 9 - No passo 3 o usuário apaga todos os itens       | _                                             |
+| 10 - No passo 4 o usuário envia a compra em branco  | 11 - Informa a necessidade de iserção do item |
+
+**Caso 2**
+
+Caso de Uso: Receber solicitação
+Atores: Fornecedor
+Propósito: Enviar itens para o solicitante da compra.
+Descrição: O fornecedor recebe a solicitação da compra do almoxarife, separa os itens, envia os itens, envia a nota da compra.
+Tipo: Primário, essencial.
+Referência (as funções básicas): 
+
+Sequências Típicas de Eventos:
+|                 Ação do Ator                        |               Resposta do Sistema                   |
+| --------------------------------------------------- | --------------------------------------------------- |
+| 1 - Acessar o sistema e a tela de compra            | _                                                   |
+| 2 - Visualizar a solicitação                        | _                                                   | 
+| 3 - Realizar a separação dos itens                  | _                                                   |
+| 4 - Seleciona os itens separados                    | _                                                   |
+| 5 - Descreve as quantias enviadas                   | _                                                   |
+| 6 - Enviar os itens                                 | _                                                   |
+| 7 - Finalizar compra                                | 8 - O sistema envia a nota fiscal para o almoxarife |
+| Exceções:                                                                                                 |
+| 9 - No passo 3 o fornecedor não possui os itens.    | _                                                   |
+| 10 - No passo 5 o fornecedor não finaliza a compra. | _                                                   |
+
+**Caso 3**
+
+Caso de Uso: Conferir itens
+Atores: Almoxarife
+Propósito: Verificar se todos os itens foram recebidos corretamente.
+Descrição: O almoxarife recebe a nota fiscal da compra, recebe os itens, realiza a conferência e inclusão dos itens no estoque e finaliza a compra.
+Tipo: Primário, essencial.
+Referência (as funções básicas): 
+
+Sequências Típicas de Eventos:
+|                     Ação do Ator                        |               Resposta do Sistema                   |
+| ------------------------------------------------------- | --------------------------------------------------- |
+| 1 - Acessar o sistema e a tela de compra                | _                                                   |
+| 2 - Visualizar a compra com status 'Enviada'            | _                                                   | 
+| 3 - Confere cada item recebido                          | _                                                   |
+| 4 - Descreve as quantias de cada item recebido          | _                                                   |
+| 5 - Confirma o recebimento                              | _                                                   |
+| 6 - Finaliza a compra                                   | _                                                   |
+| Exceções:                                                                                                     |
+| 7 - No passo 4 o almoxarife não recebeu todos os itens. | 8 - Informa um alerta para criar uma nova compra    |
+| 9 - No passo 5 o almoxarife não finaliza a compra.      | _                                                   |
