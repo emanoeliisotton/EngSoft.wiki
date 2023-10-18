@@ -237,18 +237,18 @@ top to bottom direction
 skinparam backgroundColor BACKGROUND_COLOR
 actor Almoxarife as Almox                                                #black;line:black;line.bold;text:black 
 actor Fornecedor as Forn                                                 #black;line:black;line.bold;text:black
-rectangle "SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE" as Sistema  #white;line:black;line.bold;text:black; { |
-usecase "Acessar a tela de compras" as Comp                              #lightblue;line:blue;line.bold;text:blue |
-usecase "Criar a nova compra" as Criar                                   #lightblue;line:blue;line.bold;text:blue |
-usecase "Incluir os itens desejados" as Itens                            #lightblue;line:blue;line.bold;text:blue |
-usecase "Finalizar a compra" as Finalizar                              #lightblue;line:blue;line.bold;text:blue |
-usecase "Enviar compra ao fornecedor" as EnvComp                       #lightblue;line:blue;line.bold;text:blue |
-usecase "Aguardar entrega" as Ent                                      #lightblue;line:blue;line.bold;text:blue |
-usecase "Receber a solicitação da compra" as RecComp                   #lightblue;line:blue;line.bold;text:blue |
-usecase "Separar os itens" as Separar                                  #lightblue;line:blue;line.bold;text:blue |
-usecase "Enviar os itens" as Enviar                                    #lightblue;line:blue;line.bold;text:blue |
-usecase "Receber os itens" as Rec                                      #lightblue;line:blue;line.bold;text:blue |
-usecase "Conferir os itens" as Conf                                    #lightblue;line:blue;line.bold;text:blue | 
+rectangle "SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE" as Sistema  #white;line:black;line.bold;text:black; { 
+usecase "Acessar a tela de compras" as Comp                              #lightblue;line:blue;line.bold;text:blue 
+usecase "Criar a nova compra" as Criar                                   #lightblue;line:blue;line.bold;text:blue 
+usecase "Incluir os itens desejados" as Itens                            #lightblue;line:blue;line.bold;text:blue 
+usecase "Finalizar a compra" as Finalizar                              #lightblue;line:blue;line.bold;text:blue 
+usecase "Enviar compra ao fornecedor" as EnvComp                       #lightblue;line:blue;line.bold;text:blue 
+usecase "Aguardar entrega" as Ent                                      #lightblue;line:blue;line.bold;text:blue 
+usecase "Receber a solicitação da compra" as RecComp                   #lightblue;line:blue;line.bold;text:blue 
+usecase "Separar os itens" as Separar                                  #lightblue;line:blue;line.bold;text:blue 
+usecase "Enviar os itens" as Enviar                                    #lightblue;line:blue;line.bold;text:blue 
+usecase "Receber os itens" as Rec                                      #lightblue;line:blue;line.bold;text:blue 
+usecase "Conferir os itens" as Conf                                    #lightblue;line:blue;line.bold;text:blue  
 } 
 Almox -left- Comp                         #blue;line:blue;line.bold;text:blue  
 Almox -- Criar                            #blue;line:blue;line.bold;text:blue  
