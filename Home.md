@@ -230,14 +230,15 @@ O sistema é projetado levando em consideração a diversidade de conhecimento, 
 
 ![](https://github.com/emanoeliisotton/EngSoft/blob/main/Diagrama%20UML.png)
 
-| @startuml |
-| top to bottom direction |   |
-| !define BACKGROUND_COLOR white |   |
-| skinparam backgroundColor BACKGROUND_COLOR |   |
-| actor Almoxarife as Almox                                               | #black;line:black;line.bold;text:black |
-| actor Fornecedor as Forn                                                | #black;line:black;line.bold;text:black |
-| rectangle "SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE" as Sistema | #white;line:black;line.bold;text:black; { |
-| usecase "Acessar a tela de compras" as Comp                             | #lightblue;line:blue;line.bold;text:blue |
+   >[!Código]
+   >@startuml
+   >top to bottom direction
+   >!define BACKGROUND_COLOR white 
+   >skinparam backgroundColor BACKGROUND_COLOR
+   >actor Almoxarife as Almox                                               | #black;line:black;line.bold;text:black |
+   >actor Fornecedor as Forn                                                | #black;line:black;line.bold;text:black |
+   >rectangle "SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE" as Sistema | #white;line:black;line.bold;text:black; { |
+   >usecase "Acessar a tela de compras" as Comp                             | #lightblue;line:blue;line.bold;text:blue |
 | usecase "Criar a nova compra" as Criar                                  | #lightblue;line:blue;line.bold;text:blue |
 | usecase "Incluir os itens desejados" as Itens                           | #lightblue;line:blue;line.bold;text:blue |
 | usecase "Finalizar a compra" as Finalizar                               | #lightblue;line:blue;line.bold;text:blue |
