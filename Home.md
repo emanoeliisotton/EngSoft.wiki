@@ -302,6 +302,84 @@ Conf ..> Finalizar                        #red;line:red;text:red
 #### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
 ***
+
+```
+@startuml
+!theme cloudscape-design
+<style>
+activityDiagram {
+  FontName arial
+  FontSize 18
+  diamond {
+    BackgroundColor #007FFF
+    FontColor White
+    FontName arial
+    FontSize 25
+  }
+  arrow {
+    FontColor #FF0000
+    FontName arial
+    FontSize 15
+  }
+  partition {
+    FontSize 25
+    RoundCorner 10
+    BackgroundColor #F8F8FF
+  }
+  note {
+    FontColor #000000
+    LineColor #20B2AA
+    BackgroundColor transparent
+  }
+  document {
+    LineColor #000000
+    RoundCorner 30
+  }
+}
+</style>
+
+' --- Diagrama de Atividades ---
+
+|Almoxarife(ator)|
+start
+
+partition SCL-SCMP{
+  :1 - Acessar o sistema e a tela de compra;
+  :2 - Criar um novo pedido de compra;
+  :3 - Inserir itens desejados;
+
+  |Almoxarife(ator)|
+  :4 - Enviar pedido de compra;
+
+  if (Inseriu os itens?) then ([Sim])
+    |Sistema|
+    :5 - O sistema gera um documento da solicitação;
+  else ([Não])
+    |Sistema|
+    stop
+    note right: Informa a necessidade de inserção do item
+  endif
+}
+
+|Almoxarife(ator)|
+stop
+note right: Almoxarife desiste do pedido
+
+|Almoxarife(ator)|
+stop
+note right: Almoxarife apaga um item inserido
+
+|Almoxarife(ator)|
+stop
+note right: Usuário não envia o pedido
+
+|Almoxarife(ator)|
+stop
+note right: Usuário apaga todos os itens
+
+@enduml
+```
+
 ##### 2.2.2.1 Caso de Uso expandido "Solicitar compra":
 
 ***
