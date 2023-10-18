@@ -340,6 +340,8 @@ Sequências Típicas de Eventos:
 
 ***
 
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/Caso%20de%20uso%201.png)
+
 ```
 @startuml
 !theme cloudscape-design
@@ -452,7 +454,7 @@ Sequências Típicas de Eventos:
 ##### 2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Receber solicitação, Item 2.2.2.3:
 
 ***
-
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/Caso%20de%20uso%202.png)
 ```
 @startuml
 !theme cloudscape-design
@@ -557,6 +559,7 @@ Sequências Típicas de Eventos:
 
 ##### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Conferir itens, Item 2.2.2.5:
 
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/Caso%20de%20uso%203.png)
 ```
 @startuml
 !theme cloudscape-design
