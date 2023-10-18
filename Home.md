@@ -230,58 +230,47 @@ O sistema é projetado levando em consideração a diversidade de conhecimento, 
 
 ![](https://github.com/emanoeliisotton/EngSoft/blob/main/Diagrama%20UML.png)
 
-   >[!Código] 
-
-   >@startuml
-
-   >top to bottom direction
-
-   >!define BACKGROUND_COLOR white 
-
-   >skinparam backgroundColor BACKGROUND_COLOR
-
-   >actor Almoxarife as Almox                                               | #black;line:black;line.bold;text:black |
-
-   >actor Fornecedor as Forn                                                | #black;line:black;line.bold;text:black |
-
-   >rectangle "SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE" as Sistema | #white;line:black;line.bold;text:black; { |
-
-   >usecase "Acessar a tela de compras" as Comp                             | #lightblue;line:blue;line.bold;text:blue |
-
-   >usecase "Criar a nova compra" as Criar                                  | #lightblue;line:blue;line.bold;text:blue |
-
-   >usecase "Incluir os itens desejados" as Itens                           | #lightblue;line:blue;line.bold;text:blue |
-
-| usecase "Finalizar a compra" as Finalizar                               | #lightblue;line:blue;line.bold;text:blue |
-| usecase "Enviar compra ao fornecedor" as EnvComp                        | #lightblue;line:blue;line.bold;text:blue |
-| usecase "Aguardar entrega" as Ent                                       | #lightblue;line:blue;line.bold;text:blue |
-| usecase "Receber a solicitação da compra" as RecComp                    | #lightblue;line:blue;line.bold;text:blue |
-| usecase "Separar os itens" as Separar                                   | #lightblue;line:blue;line.bold;text:blue |
-| usecase "Enviar os itens" as Enviar                                     | #lightblue;line:blue;line.bold;text:blue |
-| usecase "Receber os itens" as Rec                                       | #lightblue;line:blue;line.bold;text:blue |
-| usecase "Conferir os itens" as Conf                                     | #lightblue;line:blue;line.bold;text:blue | 
-| } |   | 
-| Almox -left- Comp                        | #blue;line:blue;line.bold;text:blue | 
-| Almox -- Criar                           | #blue;line:blue;line.bold;text:blue | 
-| Almox -- Itens                           | #blue;line:blue;line.bold;text:blue | 
-| Almox -- EnvComp                         | #blue;line:blue;line.bold;text:blue | 
-| Almox -- Ent                             | #blue;line:blue;line.bold;text:blue | 
-| Forn -left- EnvComp                      | #blue;line:blue;line.bold;text:blue | 
-| Forn -left- RecComp                      | #blue;line:blue;line.bold;text:blue | 
-| Forn -left- Separar                      | #blue;line:blue;line.bold;text:blue | 
-| Forn -left- Enviar                       | #blue;line:blue;line.bold;text:blue | 
-| Almox -- Rec                             | #blue;line:blue;line.bold;text:blue | 
-| Almox -- Conf                            | #blue;line:blue;line.bold;text:blue | 
-| Almox -- Finalizar                       | #blue;line:blue;line.bold;text:blue | 
-| Comp ..> Criar                           | #red;line:red;text:red | 
-| Criar ..> Itens                          | #red;line:red;text:red | 
-| Itens <.. EnvComp                        | #red;line:red;text:red : <<include>> | 
-| RecComp ..> Separar                      | #red;line:red;text:red | 
-| Separar <.. Enviar                       | #red;line:red;text:red : <<include>> | 
-| Rec ..> Conf                             | #red;line:red;text:red | 
-| Conf ..> Finalizar                       | #red;line:red;text:red | 
-| @enduml |    | 
-
+```
+@startuml
+top to bottom direction
+!define BACKGROUND_COLOR white 
+skinparam backgroundColor BACKGROUND_COLOR
+actor Almoxarife as Almox                                                #black;line:black;line.bold;text:black 
+actor Fornecedor as Forn                                                 #black;line:black;line.bold;text:black
+rectangle "SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE" as Sistema  #white;line:black;line.bold;text:black; { |
+usecase "Acessar a tela de compras" as Comp                              #lightblue;line:blue;line.bold;text:blue |
+usecase "Criar a nova compra" as Criar                                   #lightblue;line:blue;line.bold;text:blue |
+usecase "Incluir os itens desejados" as Itens                            #lightblue;line:blue;line.bold;text:blue |
+usecase "Finalizar a compra" as Finalizar                              #lightblue;line:blue;line.bold;text:blue |
+usecase "Enviar compra ao fornecedor" as EnvComp                       #lightblue;line:blue;line.bold;text:blue |
+usecase "Aguardar entrega" as Ent                                      #lightblue;line:blue;line.bold;text:blue |
+usecase "Receber a solicitação da compra" as RecComp                   #lightblue;line:blue;line.bold;text:blue |
+usecase "Separar os itens" as Separar                                  #lightblue;line:blue;line.bold;text:blue |
+usecase "Enviar os itens" as Enviar                                    #lightblue;line:blue;line.bold;text:blue |
+usecase "Receber os itens" as Rec                                      #lightblue;line:blue;line.bold;text:blue |
+usecase "Conferir os itens" as Conf                                    #lightblue;line:blue;line.bold;text:blue | 
+} 
+Almox -left- Comp                         #blue;line:blue;line.bold;text:blue  
+Almox -- Criar                            #blue;line:blue;line.bold;text:blue  
+Almox -- Itens                            #blue;line:blue;line.bold;text:blue  
+Almox -- EnvComp                          #blue;line:blue;line.bold;text:blue  
+Almox -- Ent                              #blue;line:blue;line.bold;text:blue  
+Forn -left- EnvComp                       #blue;line:blue;line.bold;text:blue  
+Forn -left- RecComp                       #blue;line:blue;line.bold;text:blue  
+Forn -left- Separar                       #blue;line:blue;line.bold;text:blue  
+Forn -left- Enviar                        #blue;line:blue;line.bold;text:blue  
+Almox -- Rec                              #blue;line:blue;line.bold;text:blue  
+Almox -- Conf                             #blue;line:blue;line.bold;text:blue  
+Almox -- Finalizar                        #blue;line:blue;line.bold;text:blue  
+Comp ..> Criar                            #red;line:red;text:red 
+Criar ..> Itens                           #red;line:red;text:red  
+Itens <.. EnvComp                         #red;line:red;text:red : <<include>>  
+RecComp ..> Separar                       #red;line:red;text:red 
+Separar <.. Enviar                        #red;line:red;text:red : <<include>>  
+Rec ..> Conf                              #red;line:red;text:red 
+Conf ..> Finalizar                        #red;line:red;text:red  
+@enduml 
+```
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
