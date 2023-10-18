@@ -229,7 +229,6 @@ O sistema é projetado levando em consideração a diversidade de conhecimento, 
 **DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)** SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE: Ao acessar o sistema sua primeira tela é a tela de login solicitando usuário e senha válidos que já vem cadastros no banco de dados. Ao acessar o sistema com o usuário desejado, será possível visualizar as telas na qual o mesmo possui permissões pré definidas no sistema pelo usuário administrador. O usuário irá acessar a aba ‘Estoque’ e após, acessar a aba ‘Compras’. O mesmo inicia a criação de uma nova compra, preenchendo os campos requisitados e os itens aos quais deseja realizar a compra, após o usuário deve finalizar a compra e a nota de compra é enviada ao fornecedor ao qual faz então o registro da compra e o envio dos itens à unidade de saúde que fez a solicitação. Ao receber na unidade de saúde os itens, o almoxarife faz a conferência dos itens recebidos e então finaliza a compra, informando que todos os itens estão corretos.
 
 ![](https://github.com/emanoeliisotton/EngSoft/blob/main/Diagrama%20UML.png)
-
 ```
 @startuml
 top to bottom direction
@@ -275,3 +274,24 @@ Conf ..> Finalizar                        #red;line:red;text:red
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
 ***
+
+Caso de Uso: Solicitar compra
+Atores: Almoxarife
+Propósito: Registrar uma solicitação de medicamentos.
+Descrição: O almoxarife cria uma compra no sistema, insere os itens desejados e envia a compra para o fornecedor.
+Tipo: Primário, essencial.
+Referência (as funções básicas): 
+
+Sequências Típicas de Eventos:
+|                 Ação do Ator                       |            Resposta do Sistema            |
+| -------------------------------------------------- | ----------------------------------------- |
+| 1 - Acessar o sistema e a tela de compra           | _                                         |
+| 2 - Criar um nova compra                           | _                                         | 
+| 3 - Inserir itens desejados                        | _                                         |
+| 4 - Enviar compra                                  | O sistema gera um impresso da solicitação |
+| Exceções:                                                                                      |
+| 5 - No passo 2 e 4 o almoxarife desiste do pedido. | _                                         |
+| 6 - No passo 3 o usuário apaga um item inserido.   | _                                         |
+| 7 - No passo 4 o usuário não envia a compra.       | _                                         |
+| 8 - No passo 3 o usuário apaga todos os itens      | _                                         |
+| 9 - No passo 4 o usuário envia a compra em branco  |  Informa a necessidade de iserção do item |
