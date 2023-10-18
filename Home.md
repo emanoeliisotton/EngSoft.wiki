@@ -115,10 +115,16 @@ A plataforma de operação refere-se ao ambiente em que o sistema ou aplicativo 
 **Operação para Servidores Web:**
 Hardware: Servidores em nuvem. Sistema Operacional: Linux Ubuntu Server. Servidor Web: Nginx, Apache. Banco de Dados: MySQL. Linguagens de Programação: PHP, JavaScript. Frameworks e Bibliotecas: Zend (Python), Node.js (JavaScript). A plataforma de operação deve ser suficiente para atender a uma variedade de dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior número possível de usuários.
 
-### 1.4 Perspectiva do produto
+### 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
 
 ***
-#### 1.4.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+
+- Não se aplica.
+
+### 1.5 Perspectiva do produto
+
+***
+#### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
 
 ***
 
@@ -140,7 +146,7 @@ Os clientes/usuários podem acessar o sistema por meio de um navegador da web pa
 
 O modo de operação baseado em navegador web é uma abordagem eficaz para garantir que os clientes/usuários tenham acesso ao sistema de forma conveniente, segura e flexível. Ele atende às demandas de acessibilidade, escalabilidade e compatibilidade cruzada.
 
-### 1.5 Funções do Produto
+### 1.6 Funções do Produto
 
 ***
 
@@ -217,14 +223,36 @@ O Sistema de Gestão de Solicitação e Recebimento de Materiais em Estabelecime
 
 O sistema é projetado levando em consideração a diversidade de conhecimento, experiência e especializações dos usuários. A interface de usuário é intuitiva e amigável, facilitando o uso por parte de pessoas com diferentes níveis de formação. Além disso, recursos de treinamento e documentação são fornecidos para auxiliar os usuários na utilização eficaz do sistema.
 
-## 2.2 Requisitos funcionais
+### 1.8 Restrições (Lei Geral de proteção de dados, etc...)
 
 ***
 
-### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+- Não se aplica.
+
+### 1.9 Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de bibliotecas e de sub-sistemas)
+***
+- Não se aplica.
+
+## 2 Requisitos específicos
+
+***
+### 2.1 Interfaces externas
+***
+#### 2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
+***
+- Em planejamento.
+
+#### 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+***
+- Em planejamento.
+
+### 2.2 Requisitos funcionais
 
 ***
 
+#### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+
+***
 
 **DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)** SISTEMA DE GESTÃO DE ESTOQUE EM CENTROS DE SAÚDE: Ao acessar o sistema sua primeira tela é a tela de login solicitando usuário e senha válidos que já vem cadastros no banco de dados. Ao acessar o sistema com o usuário desejado, será possível visualizar as telas na qual o mesmo possui permissões pré definidas no sistema pelo usuário administrador. O usuário irá acessar a aba ‘Estoque’ e após, acessar a aba ‘Compras’. O mesmo inicia a criação de uma nova compra, preenchendo os campos requisitados e os itens aos quais deseja realizar a compra, após o usuário deve finalizar a compra e a nota de compra é enviada ao fornecedor ao qual faz então o registro da compra e o envio dos itens à unidade de saúde que fez a solicitação. Ao receber na unidade de saúde os itens, o almoxarife faz a conferência dos itens recebidos e então finaliza a compra, informando que todos os itens estão corretos.
 
@@ -271,9 +299,13 @@ Conf ..> Finalizar                        #red;line:red;text:red
 @enduml 
 ```
 
-### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
+#### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
 ***
+##### 2.2.2.1 Caso de Uso expandido "Solicitar compra":
+
+***
+
 **Caso 1**
 
 Caso de Uso: Solicitar compra.
@@ -301,6 +333,16 @@ Sequências Típicas de Eventos:
 | 8 - No passo 4 o usuário não envia a compra.        | _                                             |
 | 9 - No passo 3 o usuário apaga todos os itens       | _                                             |
 | 10 - No passo 4 o usuário envia a compra em branco  | 11 - Informa a necessidade de iserção do item |
+
+##### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Compra, Item 2.2.2.1:
+
+
+***
+
+
+##### 2.2.2.3 Caso de Uso expandido "Receber solicitação":
+
+***
 
 **Caso 2**
 
@@ -330,6 +372,14 @@ Sequências Típicas de Eventos:
 | 9 - No passo 3 o fornecedor não possui os itens.    | _                                                   |
 | 10 - No passo 5 o fornecedor não finaliza a compra. | _                                                   |
 
+##### 2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Receber solicitação, Item 2.2.2.3:
+
+***
+
+##### 2.2.2.5 Caso de Uso expandido "Conferir itens":
+
+***
+
 **Caso 3**
 
 Caso de Uso: Conferir itens
@@ -356,3 +406,5 @@ Sequências Típicas de Eventos:
 | Exceções:                                                                                                     |
 | 7 - No passo 4 o almoxarife não recebeu todos os itens. | 8 - Informa um alerta para criar uma nova compra    |
 | 9 - No passo 5 o almoxarife não finaliza a compra.      | _                                                   |
+
+##### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Conferir itens, Item 2.2.2.5:
