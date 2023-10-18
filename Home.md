@@ -277,10 +277,15 @@ Conf ..> Finalizar                        #red;line:red;text:red
 **Caso 1**
 
 Caso de Uso: Solicitar compra.
+
 Atores: Almoxarife.
+
 Propósito: Registrar uma solicitação de medicamentos.
+
 Descrição: O almoxarife cria uma compra no sistema, insere os itens desejados e envia a compra para o fornecedor.
+
 Tipo: Primário, essencial.
+
 Referência (as funções básicas): R1.1, R1.2, R1.5, R1.7, R1.8, R1.9.
 
 Sequências Típicas de Eventos:
@@ -300,10 +305,15 @@ Sequências Típicas de Eventos:
 **Caso 2**
 
 Caso de Uso: Receber solicitação.
+
 Atores: Fornecedor.
+
 Propósito: Enviar itens para o solicitante da compra.
+
 Descrição: O fornecedor recebe a solicitação da compra do almoxarife, separa os itens, envia os itens, envia a nota da compra.
+
 Tipo: Primário, essencial.
+
 Referência (as funções básicas): R1.2, R1.3, R1.4, R1.5, R1.7, R1.8, R1.9.
 
 Sequências Típicas de Eventos:
@@ -323,10 +333,15 @@ Sequências Típicas de Eventos:
 **Caso 3**
 
 Caso de Uso: Conferir itens
+
 Atores: Almoxarife
+
 Propósito: Verificar se todos os itens foram recebidos corretamente.
+
 Descrição: O almoxarife recebe a nota fiscal da compra, recebe os itens, realiza a conferência e inclusão dos itens no estoque e finaliza a compra.
+
 Tipo: Primário, essencial.
+
 Referência (as funções básicas): R1.5, R1.6, R1.7, R1.8, R1.9
 
 Sequências Típicas de Eventos:
