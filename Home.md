@@ -327,7 +327,7 @@ Sequências Típicas de Eventos:
 | 1 - Acessar o sistema e a tela de compra            | _                                             |
 | 2 - Criar um nova compra                            | _                                             | 
 | 3 - Inserir itens desejados                         | _                                             |
-| 4 - Enviar compra                                   | 5 - O sistema gera um impresso da solicitação |
+| 4 - Enviar pedido compra                            | 5 - O sistema gera um impresso da solicitação |
 | Exceções:                                                                                           |
 | 6 - No passo 2 e 4 o almoxarife desiste do pedido.  | _                                             |
 | 7 - No passo 3 o usuário apaga um item inserido.    | _                                             |
@@ -550,9 +550,79 @@ Sequências Típicas de Eventos:
 | 3 - Confere cada item recebido                          | _                                                   |
 | 4 - Descreve as quantias de cada item recebido          | _                                                   |
 | 5 - Confirma o recebimento                              | _                                                   |
-| 6 - Finaliza a compra                                   | _                                                   |
+| 6 - Finaliza a compra                                   | 7. Informa que a compra foi recebida                |
 | Exceções:                                                                                                     |
-| 7 - No passo 4 o almoxarife não recebeu todos os itens. | 8 - Informa um alerta para criar uma nova compra    |
-| 9 - No passo 5 o almoxarife não finaliza a compra.      | _                                                   |
+| 8 - No passo 4 o almoxarife não recebeu todos os itens. | 9 - Informa um alerta para criar uma nova compra    |
+| 10 - No passo 5 o almoxarife não finaliza a compra.     | _                                                   |
 
 ##### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Conferir itens, Item 2.2.2.5:
+
+```
+@startuml
+!theme cloudscape-design
+<style>
+activityDiagram {
+  FontName arial
+  FontSize 18
+  diamond {
+    BackgroundColor #007FFF
+    FontColor White
+    FontName arial
+    FontSize 25
+  }
+  arrow {
+    FontColor #FF0000
+    FontName arial
+    FontSize 15
+  }
+  partition {
+    FontSize 25
+    RoundCorner 10
+    BackgroundColor #F8F8FF
+  }
+  note {
+    FontColor #000000
+    LineColor #20B2AA
+    BackgroundColor transparent
+  }
+  document {
+    LineColor #000000
+    RoundCorner 30
+  }
+}
+</style>
+
+' --- Diagrama de Atividades ---
+
+|Almoxarife(ator)|
+start
+
+partition SCL-SCMP{
+  :1 - Acessar o sistema e a tela de compra;
+  :2 - Visualizar a compra com status 'Enviada';
+  :3 - Conferir cada item recebido;
+  :4 - Descreve as quantias de cada item recebido;
+if (Recebeu todos os itens?) then ([Sim])
+  |Almoxarife(ator)|
+  :5 - Confirma o recebimento;
+  :6 - Finaliza a compra;
+  |Almoxarife(ator)|
+  if (Finalizou a compra?) then ([Sim])
+    |Sistema|
+    :7 - O sistema envia notificação informando que a compra foi recebida;
+  else ([Não])
+    |Sistema|
+    stop
+    note right: Necessário finalizar a compra
+    endif 
+else ([Não])
+  |Sistema|
+  stop
+  note right: Crie uma nova compra para solicitar os itens faltantes
+  endif
+}
+
+|Almoxarife(ator)|
+stop
+@enduml
+```
