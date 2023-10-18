@@ -303,6 +303,43 @@ Conf ..> Finalizar                        #red;line:red;text:red
 
 ***
 
+##### 2.2.2.1 Caso de Uso expandido "Solicitar compra":
+
+***
+
+**Caso 1**
+
+Caso de Uso: Solicitar compra.
+
+Atores: Almoxarife.
+
+Propósito: Registrar uma solicitação de medicamentos.
+
+Descrição: O almoxarife cria uma compra no sistema, insere os itens desejados e envia a compra para o fornecedor.
+
+Tipo: Primário, essencial.
+
+Referência (as funções básicas): R1.1, R1.2, R1.5, R1.7, R1.8, R1.9.
+
+Sequências Típicas de Eventos:
+|                 Ação do Ator                        |               Resposta do Sistema             |
+| --------------------------------------------------  | --------------------------------------------- |
+| 1 - Acessar o sistema e a tela de compra            | _                                             |
+| 2 - Criar um nova compra                            | _                                             | 
+| 3 - Inserir itens desejados                         | _                                             |
+| 4 - Enviar compra                                   | 5 - O sistema gera um impresso da solicitação |
+| Exceções:                                                                                           |
+| 6 - No passo 2 e 4 o almoxarife desiste do pedido.  | _                                             |
+| 7 - No passo 3 o usuário apaga um item inserido.    | _                                             |
+| 8 - No passo 4 o usuário não envia a compra.        | _                                             |
+| 9 - No passo 3 o usuário apaga todos os itens       | _                                             |
+| 10 - No passo 4 o usuário envia a compra em branco  | 11 - Informa a necessidade de iserção do item |
+
+##### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Compra, Item 2.2.2.1:
+
+
+***
+
 ```
 @startuml
 !theme cloudscape-design
@@ -380,44 +417,6 @@ note right: Usuário apaga todos os itens
 @enduml
 ```
 
-##### 2.2.2.1 Caso de Uso expandido "Solicitar compra":
-
-***
-
-**Caso 1**
-
-Caso de Uso: Solicitar compra.
-
-Atores: Almoxarife.
-
-Propósito: Registrar uma solicitação de medicamentos.
-
-Descrição: O almoxarife cria uma compra no sistema, insere os itens desejados e envia a compra para o fornecedor.
-
-Tipo: Primário, essencial.
-
-Referência (as funções básicas): R1.1, R1.2, R1.5, R1.7, R1.8, R1.9.
-
-Sequências Típicas de Eventos:
-|                 Ação do Ator                        |               Resposta do Sistema             |
-| --------------------------------------------------  | --------------------------------------------- |
-| 1 - Acessar o sistema e a tela de compra            | _                                             |
-| 2 - Criar um nova compra                            | _                                             | 
-| 3 - Inserir itens desejados                         | _                                             |
-| 4 - Enviar compra                                   | 5 - O sistema gera um impresso da solicitação |
-| Exceções:                                                                                           |
-| 6 - No passo 2 e 4 o almoxarife desiste do pedido.  | _                                             |
-| 7 - No passo 3 o usuário apaga um item inserido.    | _                                             |
-| 8 - No passo 4 o usuário não envia a compra.        | _                                             |
-| 9 - No passo 3 o usuário apaga todos os itens       | _                                             |
-| 10 - No passo 4 o usuário envia a compra em branco  | 11 - Informa a necessidade de iserção do item |
-
-##### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Compra, Item 2.2.2.1:
-
-
-***
-
-
 ##### 2.2.2.3 Caso de Uso expandido "Receber solicitação":
 
 ***
@@ -453,6 +452,77 @@ Sequências Típicas de Eventos:
 ##### 2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Receber solicitação, Item 2.2.2.3:
 
 ***
+
+```
+@startuml
+!theme cloudscape-design
+<style>
+activityDiagram {
+  FontName arial
+  FontSize 18
+  diamond {
+    BackgroundColor #007FFF
+    FontColor White
+    FontName arial
+    FontSize 25
+  }
+  arrow {
+    FontColor #FF0000
+    FontName arial
+    FontSize 15
+  }
+  partition {
+    FontSize 25
+    RoundCorner 10
+    BackgroundColor #F8F8FF
+  }
+  note {
+    FontColor #000000
+    LineColor #20B2AA
+    BackgroundColor transparent
+  }
+  document {
+    LineColor #000000
+    RoundCorner 30
+  }
+}
+</style>
+
+' --- Diagrama de Atividades ---
+
+|Fornecedor(ator)|
+start
+
+partition SCL-SCMP{
+  :1 - Acessar o sistema e a tela de compra;
+  :2 - Visualizar a solicitação;
+  :3 - Realizar a separação dos itens;
+  :4 - Seleciona os itens separados;
+if (Possui todos os itens?) then ([Sim])
+  |Fornecedor(ator)|
+  :5 - Descreve as quantias enviadas;
+  :6 - Enviar os itens;
+  :7 - Finalizar compra;
+  |Fornecedor(ator)|
+  if (Finalizou a compra?) then ([Sim])
+    |Sistema|
+    :8 - O sistema envia a nota fiscal para o almoxarife;
+  else ([Não])
+    |Sistema|
+    stop
+    note right: Necessário finalizar a compra
+    endif 
+else ([Não])
+  |Sistema|
+  stop
+  note right: Necessário informar justificativa para enviar número menor de itens
+  endif
+}
+
+|Fornecedor(ator)|
+stop
+@enduml
+```
 
 ##### 2.2.2.5 Caso de Uso expandido "Conferir itens":
 
