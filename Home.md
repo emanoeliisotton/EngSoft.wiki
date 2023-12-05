@@ -629,3 +629,10 @@ else ([Não])
 stop
 @enduml
 ```
+***
+2.4 Objetos/Classes
+
+***
+
+2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
+
