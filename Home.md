@@ -559,7 +559,7 @@ Sequências Típicas de Eventos:
 
 ##### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Conferir itens, Item 2.2.2.5:
 
-![](https://github.com/emanoeliisotton/EngSoft/blob/main/Caso%20de%20uso%203.png)
+![]()
 ```
 @startuml
 !theme cloudscape-design
@@ -591,6 +591,7 @@ activityDiagram {
   document {
     LineColor #000000
     RoundCorner 30
+    BackgroundColor #F8F8FF
   }
 }
 </style>
