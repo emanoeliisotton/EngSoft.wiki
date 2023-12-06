@@ -636,3 +636,4 @@ stop
 
 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
 
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/PlantUML%20-%20Modelo%20de%20Dom%C3%ADnio.png)
