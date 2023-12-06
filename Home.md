@@ -340,7 +340,7 @@ Sequências Típicas de Eventos:
 
 ***
 
-![](https://github.com/emanoeliisotton/EngSoft/blob/main/Caso%20de%20uso%201.png)
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/expandedusecase1.png)
 
 ```
 @startuml
@@ -373,6 +373,7 @@ activityDiagram {
   document {
     LineColor #000000
     RoundCorner 30
+    BackgroundColor #F8F8FF
   }
 }
 </style>
@@ -454,7 +455,7 @@ Sequências Típicas de Eventos:
 ##### 2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Receber solicitação, Item 2.2.2.3:
 
 ***
-![](https://github.com/emanoeliisotton/EngSoft/blob/main/Caso%20de%20uso%202.png)
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/expandedusecase2.png)
 ```
 @startuml
 !theme cloudscape-design
@@ -486,6 +487,7 @@ activityDiagram {
   document {
     LineColor #000000
     RoundCorner 30
+    BackgroundColor #F8F8FF
   }
 }
 </style>
@@ -559,7 +561,7 @@ Sequências Típicas de Eventos:
 
 ##### 2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Conferir itens, Item 2.2.2.5:
 
-![]()
+![](https://github.com/emanoeliisotton/EngSoft/blob/main/expandedusecase.png)
 ```
 @startuml
 !theme cloudscape-design
