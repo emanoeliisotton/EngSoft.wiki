@@ -637,3 +637,130 @@ stop
 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
 
 ![](https://github.com/emanoeliisotton/EngSoft/blob/main/PlantUML%20-%20Modelo%20de%20Dom%C3%ADnio.png)
+
+```
+@startuml
+
+!theme carbon-gray
+!define BACKGROUND_COLOR white
+skinparam backgroundColor BACKGROUND_COLOR
+
+' Definindo as classes
+
+class almoxarife{
+  - nome: String
+  - cargo: String
+  - estabelecimento: String
+}
+
+class solicitarCompra{
+  - usuarioSolicitante: String
+  - dataCriacao: Date
+  - fornecedor: String
+  - estabelecimentoSolicitante: String
+  - status: String
+  - material: String
+  - quantidade: Int 
+  - valorTotal: Float
+  - valorPorMaterial: Float
+}
+
+
+class conferencia{
+  - dataRecebimento: Date
+  - fornecedor: String
+  - localRecebimento: String
+  - materialRecebido: String
+  - qtdRecebida: Int
+  - valorTotal: Float
+  - valorPorMaterial: Float
+}
+
+class relatorioCompras{
+  - usuarioSolicitante: String
+  - dataCriacao: Date
+  - fornecedor: String
+  - estabelecimentoSolicitante: String
+  - material: String
+  - quantidade: Int
+  - dataRecebimento: Date
+  - localRecebimento: String
+  - materialEnviado: String
+  - quantidadeEnviada: Int
+  - valorTotal: Float
+  - valorPorMaterial: Float
+}
+
+class historicoCompras{
+  - usuarioSolicitante: String
+  - dataCriacao: Date
+  - dataRecebimento: Date
+  - fornecedor: String
+  - material: String
+  - quantidade: Int
+  - valorTotal: Float
+  - valorPorMaterial: Float
+}
+
+class fornecedor{
+  - nome: String
+  - endereco: String
+  - tipoMaterial: String 
+  - tabelaPrecos: String
+}
+
+class recebimentoSolicitacao{
+  - usuarioSolicitante: String
+  - estabelecimentoSolicitante: String
+  - dataSolicitacao: Date
+  - status: String
+  - material: String
+  - quantidade: Int
+  - materialDisponivel: String
+  - quantidadeDisponivel: String
+  - valorTotal: Float
+  - valorPorMaterial: Float
+}
+
+class envioMateriais{
+  - usuarioSolicitante: String
+  - estabelecimentoSolicitante: String
+  - dataEnvio: Date
+  - fornecedor: String
+  - materialEnviado: String
+  - quantidadeEnviada: Int
+  - valorTotal: Float
+  - valorPorMaterial: Float
+}
+
+
+class relatorioDesempenhoForn{
+  - fornecedor: String
+  - competencia: Int
+  - qtdComprasFinalizadas: Int
+  - qtdComprasRecusadas: Int
+  - qtdComprasEmProcessamento: Int
+  - valorPorMaterialNaCompt: Float
+  - valorTotalNaCompt: Float
+  - valorTotalGeral: Float
+  - valorGeralPorMaterial: Float
+}
+
+' Relações de associação com multiplicidades e direções
+
+
+almoxarife "*" -left-* "0..*" solicitarCompra #line:black;text:blue : Cria solicitação <
+almoxarife "*" -- "0..*" fornecedor #line:black;text:blue : Envia solicitação <
+recebimentoSolicitacao "1" -left-* "0..1" solicitarCompra #line:black;text:blue : Recebe solicitacao <
+fornecedor "*" -left-o "0..*" recebimentoSolicitacao #line:black;text:blue : Recebe solicitação <
+recebimentoSolicitacao "*" *-- "0..*" envioMateriais #line:black;text:blue : Envia os materias >
+fornecedor "1" -- "0..*" envioMateriais #line:black;text:blue : Envia para o solicitante <
+almoxarife "*" -- "0..1" conferencia #line:black;text:blue : Confere e atualiza status <
+envioMateriais "*" --* "0..1" conferencia #line:black;text:blue : Recebe materiais >
+almoxarife "*" -up- "0..*" historicoCompras #line:black;text:blue : Visualiza solicitações feitas <
+almoxarife "*" -right- "0..*" relatorioCompras #line:black;text:blue : Emite relatorio <
+fornecedor "*" -up- "0..*" relatorioDesempenhoForn #line:black;text:blue : Emite relatorio <
+
+
+
+@enduml
