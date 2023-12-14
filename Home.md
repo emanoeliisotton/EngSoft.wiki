@@ -633,6 +633,14 @@ stop
 @enduml
 ```
 ***
+
+***
+### 2.3 Diagrama de Atividades
+***
+
+![](ttps://github.com/emanoeliisotton/EngSoft/blob/main/Diagrama%20de%20Atividades.png)
+
+***
 ### 2.4 Objetos/Classes
 
 ***
